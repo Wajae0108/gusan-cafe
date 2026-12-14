@@ -5,12 +5,22 @@ export default function HomePage() {
   return (
     <>
       <section className="hero">
-        <h1>구산역 근처 카페, 후기로 매긴 만족도</h1>
-        <p>
-          6호선 구산역 주변 카페를 찾고, 카페마다 블로그 방문 후기를 검색해 긍정·부정 표현을 세어 100점 만점으로 점수를 매깁니다.
-        </p>
+        <div className="hero-glow" />
+        <div className="hero-inner">
+          <p className="eyebrow">EUNPYEONG · GUSAN STATION · LINE 6</p>
+          <h1>
+            구산역 카페,
+            <br />
+            <em>후기</em>로 골라 마시다
+          </h1>
+          <p className="hero-sub">
+            주변 카페마다 블로그 방문 후기를 찾아 맛 · 분위기 · 서비스 · 가격 표현을 읽고 100점 만점으로 점수를 매겼어요.
+          </p>
+        </div>
       </section>
-      <CafeExplorer />
+      <div className="container">
+        <CafeExplorer />
+      </div>
     </>
   );
 }

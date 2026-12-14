@@ -2,10 +2,10 @@
 
 export default function Error({ error, retry }) {
   return (
-    <div className="info error">
+    <div className="container notice error">
       <h1>문제가 생겼습니다</h1>
       <p>{error instanceof Error ? error.message : "알 수 없는 오류"}</p>
-      <button onClick={() => retry()}>다시 시도</button>
+      <button className="btn" onClick={() => retry()}>다시 시도</button>
     </div>
   );
 }

@@ -4,7 +4,7 @@ export const metadata = { title: "계산 방식" };
 
 export default function AboutPage() {
   return (
-    <article className="detail about">
+    <article className="container about">
       <h1>만족도는 이렇게 계산합니다</h1>
 
       <section className="panel">

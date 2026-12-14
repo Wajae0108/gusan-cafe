@@ -1,3 +1,3 @@
 export default function Loading() {
-  return <p className="info">불러오는 중…</p>;
+  return <div className="container notice">불러오는 중…</div>;
 }

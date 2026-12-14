@@ -13,5 +13,9 @@ export async function generateMetadata({ params, searchParams }) {
 export default async function CafePage({ params }) {
   const { id } = await params;
   if (!/^\d+$/.test(id)) notFound(); // 카카오 장소 ID는 숫자뿐
-  return <CafeDetail id={id} />;
+  return (
+    <div className="container">
+      <CafeDetail id={id} />
+    </div>
+  );
 }
